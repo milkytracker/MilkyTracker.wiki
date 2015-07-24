@@ -1,5 +1,3 @@
-# To-do for next release
-
 ## General
 * Use the bug tracker to track any unaddressed bugs reported on the forum and try to fix them
 * Get zlib/zziplib etc out of project; perhaps submodule-ify if possible
