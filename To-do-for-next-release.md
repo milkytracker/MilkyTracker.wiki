@@ -12,6 +12,7 @@
 ### Cocoa
 * Implement MIDI support - _in progress (Dale)_
 * Preferences dialog for MIDI devices at least - _in progress (Dale)_
+* Document icons for file association, like how MacVim does it (using docerator) - _in progress (Dale)_
 
 ### SDL2
 ...
