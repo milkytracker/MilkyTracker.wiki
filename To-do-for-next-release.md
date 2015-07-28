@@ -7,7 +7,9 @@
 
 ## Port-specific
 ### Windows
-...
+* Upgrade MilkyTracker for HiDPI support and modern UI look and feel - _in progress (Dale)_
+* Add higher-res icons to resources to compliment the above - _in progress (Dale)_
+* Investigate audio APIs - (WaveOut is crashing for me on 32/64 built with VS2015; might need a fix -Dale). Look at XAudio2 to replace the now-possibly-deprecated DirectSound? Might give us better latency without ASIO.
 
 ### Cocoa
 * Implement MIDI support - _in progress (Dale)_
