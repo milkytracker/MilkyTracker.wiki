@@ -96,7 +96,7 @@ You’ll notice if you try to play anything, you’ll get clicking noises rather
 
 # Composing The Song
 
-## Overiew
+## Overview
 ![pic 4](http://i.imgur.com/g3uomnm.jpg)
 
 Now it’s time to start composing!
